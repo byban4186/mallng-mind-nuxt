@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/*
+  말랑한 마음 · 감정 탐색
+  따뜻하고 친근하되 아동적이지 않게. 감정을 병리화하지 않는 톤.
+  디자인 토큰은 브랜드 가이드를 받은 뒤 여기서 확정한다.
+*/
+@theme static {
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, sans-serif;
+}
+
+:root {
+  --ui-radius: 0.75rem;
+}
+
+/* 모바일 우선. 9블록 상세를 읽을 수 있게 본문 행간을 넉넉히 준다 */
+body {
+  @apply text-base leading-relaxed antialiased;
+}

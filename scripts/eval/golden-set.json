@@ -1,0 +1,15 @@
+{
+  "_comment": "골든셋 50문장. 착수 전에 말랑한 마음(심리 전문가)에게 받는다. 실제 상담 사례에서 뽑은 상황 서술 + 그 상황에서 나올 법한 감정 2~3개. 아래는 형식을 보여주기 위한 요청서 예시 2건이고, 나머지 48건은 수령 후 채운다.",
+  "cases": [
+    {
+      "id": "G001",
+      "input": "열심히 준비했는데 아무도 알아주지 않은 것 같다.",
+      "expected": ["seowoonham", "heotalham", "soksangham", "oerowoom"]
+    },
+    {
+      "id": "G002",
+      "input": "친구가 내 연락에는 답하지 않으면서 다른 사람과 노는 사진을 올렸다.",
+      "expected": ["seowoonham", "soeoegam", "jiltu", "oerowoom", "bunno"]
+    }
+  ]
+}
